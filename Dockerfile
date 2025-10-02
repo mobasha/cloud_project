@@ -13,6 +13,8 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Make folders for runtime mounts (auth, schemas)
+# Make folders for runtime mounts (auth, schemas)
+
 RUN mkdir -p /app/auth /app/schemas
 COPY service.py ./service.py
 COPY schemas ./schemas
