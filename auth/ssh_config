@@ -1,0 +1,6 @@
+Host group11
+  Port 22
+  IdentitiesOnly yes
+  User ubuntu
+  HostName 34.254.6.84
+  IdentityFile ~/.ssh/group11_rsa
