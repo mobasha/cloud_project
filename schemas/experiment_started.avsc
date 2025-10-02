@@ -1,0 +1,8 @@
+{
+  "type": "record",
+  "name": "experiment_started",
+  "fields": [
+    { "name": "experiment", "type": "string" },
+    { "name": "timestamp",  "type": "double" }
+  ]
+}

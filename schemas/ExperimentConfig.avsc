@@ -1,0 +1,23 @@
+{
+  "type": "record",
+  "name": "ExperimentConfig",
+  "fields": [
+    { "name": "experiment", "type": "string" },
+    { "name": "researcher", "type": "string" },
+    {
+      "name": "sensors",
+      "type": { "type": "array", "items": "string" }
+    },
+    {
+      "name": "temperature_range",
+      "type": {
+        "type": "record",
+        "name": "temperature_range",
+        "fields": [
+          { "name": "upper_threshold", "type": "float" },
+          { "name": "lower_threshold", "type": "float" }
+        ]
+      }
+    }
+  ]
+}
